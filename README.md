@@ -2,6 +2,30 @@
 
 A console app that keeps one first-in, first-out waitlist per organ, registers and removes recipients, matches a donor organ to the first blood-compatible person in line, and estimates how long a waiting patient has left.
 
+**Deliverable 5: Final Build & Presentation (December 2)**
+
+---
+
+## Attribution
+
+| Class / test file | Who worked on it | How |
+|---|---|---|
+| `Recipient` | Elijah, Kaustubh | Elijah wrote it and added `frontSince` for wait time. Kaustubh added `getBloodType`/`setBloodType` in D3. |
+| `RecipientTest` | Elijah | Wrote. |
+| `WaitlistDeque` | Andrew, Elijah, Prateek | Andrew wrote the doubly linked queue. Elijah added `markFront` and `positionOf` for wait time. Prateek added the `Clock` constructor. |
+| `WaitlistDequeTest` | Andrew, Kaustubh | Andrew wrote. Kaustubh revised it: added `@Test`/`@BeforeEach` so the tests run, fixed `testEnqueue` (enqueue returns the node), and added the interleaved-order and `remove` tests (GenAI-assisted). |
+| `WaitlistManager` | Kaustubh, Elijah, Prateek | Kaustubh wrote it and fixed `dequeueRecipient` to call WaitlistDeque correctly (GenAI-assisted review). Elijah added `estimateWaitTime` and `recordFrontWait` (GenAI-assisted planning). Prateek added the `Clock` constructor, `getRecipient`, `getPosition`, `isRegistered`, `isKnownOrgan`, `isValidBloodType`. |
+| `WaitlistManagerTest` | Kaustubh | Wrote. |
+| `WaitTimeTest` | Prateek | Wrote all 22 tests (GenAI-assisted). |
+| `FakeClock` | Prateek | Wrote (GenAI-assisted design). |
+| `OutputViewer` | Prateek, Elijah, Andrew | Prateek wrote the view, per-field checks, Look up a patient, and the View-all summary. Elijah added the Estimate wait time option. Andrew worked on blood type Rh/uppercase handling (GenAI used to confirm `toUpperCase()` behavior). |
+| `OutputViewerTest` | Prateek | Wrote; added wait-time, lookup, and input-check tests (GenAI-assisted). |
+| `StubWaitlistManager` | Prateek | Wrote (the D3 stubbed controller); updated for the new methods. |
+| `README.md` | All four | Each member wrote their own section; Kaustubh revised it into this format with GenAI help. |
+
+
+
+
 **Deliverable 4: Second Prototype + Tests (November 18)**
 
 ---
