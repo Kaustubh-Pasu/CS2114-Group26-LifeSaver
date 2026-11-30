@@ -2,9 +2,8 @@
 
 A console app that keeps one first-in, first-out waitlist per organ, registers and removes recipients, matches a donor organ to the first blood-compatible person in line, and estimates how long a waiting patient has left.
 
-**Deliverable 5: Final Build & Presentation (December 2)**
+## Appendix: D5 Final Build & Presentation (December 2)
 
----
 
 ## Attribution
 
@@ -26,8 +25,6 @@ A console app that keeps one first-in, first-out waitlist per organ, registers a
 
 
 ## Appendix: D4 Second Prototype + Tests (November 18)
-
----
 
 ## How to Compile and Run
 
