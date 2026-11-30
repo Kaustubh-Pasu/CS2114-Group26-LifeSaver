@@ -25,8 +25,7 @@ A console app that keeps one first-in, first-out waitlist per organ, registers a
 
 
 
-
-**Deliverable 4: Second Prototype + Tests (November 18)**
+## Appendix: D4 Second Prototype + Tests (November 18)
 
 ---
 
