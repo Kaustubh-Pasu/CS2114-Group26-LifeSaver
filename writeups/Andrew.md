@@ -15,11 +15,12 @@ Whatever attribution style your team chooses, it is important to communicate wit
 
 **Where did keeping the model and view apart pay off?**
 ---
-
+For our project, separating the model and the view provides a potential for the view to be modified with better visibility, or choose to show or hide information, while the information is still held at the model. 
+Especially our project handles sensitive information of patients, and right now it is intended to be used by managing waiting recipients and matching them with donors. In the future, we can hide certain information and develop the application to be used by different users who should not have access to sensitive information but use it for research purposes, for example. 
 
 **What did adding your D4 feature reveal about your design — and what would you draw differently if you started over?**
 ---
-
+It was designed more towards the actual use for organ recipient managing purposes by adding features that would be actually helpful in real situations. We added two major features: one was estimating a wait time for the certain organ, and the other was implementing RH blood type. Having a second chance to develop a prototype gave us more flexibility to think about the real users and the features they would need. If we started all over, I would have added a way to import a database with the recipient data filled, since there are 100,000 recipients waiting for a donor organ each year in America. 
 
 **Where did MVC feel like overhead, and how did you handle it?**
 ---
