@@ -3,6 +3,7 @@
 ---
 
 Nothing much changed from the spec, but there were minor changes of data structures types from the design to actual code (i.e. Singly linked queue -> Double Ended Queue) 
+We weren't able to meet the MVP using the singly linked queue, and those features needed to be double ended queue, which we missed when planning the spec.
 
 
 **What does “separation of concerns” mean to you after this project?**
@@ -28,3 +29,4 @@ It was designed more towards the actual use for organ recipient managing purpose
 
 **How did your approach to using GenAI shift across all three projects? (Draw on your GenAI notes from each deliverable.)**
 ---
+At first I used genAI to fix bugs, getting help for how to implement features intended. Later, I used them for more smaller purposes, such as finding string method uses, importing API needed, etc. Those helped me save more time compared to searching on google and finding for solutions from various sources that pop up through searching. 
