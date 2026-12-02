@@ -1,7 +1,7 @@
 	
 **What changed from the spec, and why?**
 
-
+Nothing much changed from the spec, but there were minor changes of data structures types from the design to actual code (i.e. Singly linked queue -> Double Ended Queue) 
 
 **What does “separation of concerns” mean to you after this project?**
 
