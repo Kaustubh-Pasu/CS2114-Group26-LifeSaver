@@ -25,7 +25,7 @@ It was designed more towards the actual use for organ recipient managing purpose
 
 **Where did MVC feel like overhead, and how did you handle it?**
 ---
-
+One of our goals was to implement a feature that displayed average waiting time for the donor. We imported java.time.Duration to use real time. However, since it uses real time, testing time that goes over 5 minutes were tricky. We solved this by 
 
 **How did your approach to using GenAI shift across all three projects? (Draw on your GenAI notes from each deliverable.)**
 ---
