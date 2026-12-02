@@ -1,4 +1,5 @@
 - What changed from the spec, and why?
+
 One of the biggest changes on my end for the spec was what I actually built. I ended up writing the Recipient despite being planned differently. This was originally planned for Kaustubh to write, but it made more sense for us to split because I wrote stuff in the spec more related to Recipient while Kaustubh was better suited for WaitlistManager. 
 For the later revisions, I ended up writing the stretch goal that estimates WaitTime.
 We ended up moving the validation logic as well out of Recipient and into the waitlist manager. We changed Node to DLNode (but this was sort of a mistake within the scope and we realized that there was no way to make Node work the way we wanted while staying efficient). 
@@ -21,4 +22,5 @@ After our intial early prototype build, it could feel incredibly tedious to add 
 
 
 - How did your approach to using GenAI shift across all three projects? (Draw on your GenAI notes from each deliverable.)
+
 Early projects I was somewhat afraid to use GenAI because I have never been in a class that allows it so it was kind of unclear how much was an ethical and reasonable amount to use. I became more comfortable with using it in programming with the project and helping me plan stuff out. I tried to avoid having it just output a huge chunk of code and copy pasting since that would lead to me not really understanding the code and make even more communication issues with my team. I also found that GenAI can be useful for formatting and documentation. I personally haven't used it much for this, but I have seen my team members have some success in using it to format our spec doc (for example) or other documents before submitting so they look clean and easy to read. 
