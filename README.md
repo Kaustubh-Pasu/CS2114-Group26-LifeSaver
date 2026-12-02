@@ -7,6 +7,15 @@ A console app that keeps one first-in, first-out waitlist per organ, registers a
 
 ## Attribution
 
+| Slideshow Parts | Who worked on it |
+|---|---|
+| What We Built | Andrew |
+| How the app works / Demo | Andrew |
+| What went well and didn’t | Kaustubh |
+| Gen-AI usage | Elijah |
+| What we would do differently | Elijah |
+
+
 | Class / test file | Who worked on it | How |
 |---|---|---|
 | `Recipient` | Elijah, Kaustubh | Elijah wrote it and added `frontSince` for wait time. Kaustubh added `getBloodType`/`setBloodType` in D3. |
