@@ -11,7 +11,7 @@ A console app that keeps one first-in, first-out waitlist per organ, registers a
 |---|---|
 | What We Built | Andrew |
 | How the app works / Demo | Andrew |
-| What went well and didn’t | Kaustubh |
+| What went well and didn’t | Kaustubh, Prateek |
 | Gen-AI usage | Elijah |
 | What we would do differently | Elijah |
 
